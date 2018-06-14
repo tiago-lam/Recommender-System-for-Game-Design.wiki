@@ -9,3 +9,9 @@ Example:
 Note:
 
 Exceptions apply for third-party codes.
+
+### JS Variables
+
+If it refers to an HTML element:
+
+var name + element tag. 
