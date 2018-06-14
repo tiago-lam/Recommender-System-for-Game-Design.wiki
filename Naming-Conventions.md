@@ -1,6 +1,6 @@
 ### HTML Ids
 
-Name + element tag. The first letter of the element letter should appear with capital case.
+Name + element tag + "Id" (optional). The first letter of the element tag must appear with a capital case.
 
 Example:
 
