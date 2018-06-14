@@ -6,3 +6,6 @@ Example:
 
 `<ul id="spriteListUl"></ul>`
 
+Note:
+
+Exceptions apply for third-party codes.
