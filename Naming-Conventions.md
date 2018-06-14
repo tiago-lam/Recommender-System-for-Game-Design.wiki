@@ -1,6 +1,8 @@
 ### HTML Ids
 
-name + elementTag
+Name + element tag. The first letter of the element letter should appear with capital case.
 
-Example: <ul id="spriteListUl"></ul>
+Example:
+
+`<ul id="spriteListUl"></ul>`
 
